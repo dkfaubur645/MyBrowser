@@ -1,0 +1,8 @@
+{
+  "src": [
+    "other/BrowserHome",
+    "other/BrowserDemo",
+    "pages/Index",
+    "other/Page"
+  ]
+}

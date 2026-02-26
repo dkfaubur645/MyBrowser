@@ -1,0 +1,58 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\Fanha\\.ohos\\config\\default_MyBrowser_qi0D1o6XuZE_j5oDOdtdEy4hp2_eSLcvl4lnrvAKNQg=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001AE99088815C8BDA63E779B0A8950F3F64A8DF28C7FDE52942709F929FB5952C5B88357B68A668",
+          "profile": "C:\\Users\\Fanha\\.ohos\\config\\default_MyBrowser_qi0D1o6XuZE_j5oDOdtdEy4hp2_eSLcvl4lnrvAKNQg=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\Fanha\\.ohos\\config\\default_MyBrowser_qi0D1o6XuZE_j5oDOdtdEy4hp2_eSLcvl4lnrvAKNQg=.p12",
+          "storePassword": "0000001A52C24525E645C044ADE8B3F2CAF20C01A74865AFC9A73CF611DEEA89BC62C17A4D7F596FE924"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.1.0(23)",
+        "compatibleSdkVersion": "6.0.2(22)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          },
+
+        },
+
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
